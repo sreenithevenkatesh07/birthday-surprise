@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Dancing+Script:wght@500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-script: "Dancing Script", "Georgia", cursive, serif;
+  --font-playfair: "Playfair Display", "Georgia", serif;
+  --font-caveat: "Caveat", "Comic Sans MS", cursive, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+/* Custom Delightful Micro-Animations & Utilities */
+@layer utilities {
+  .animate-spin-slow {
+    animation: spin 8s linear infinite;
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Global styles for letter and storybook selection highlights */
+::selection {
+  background-color: rgba(255, 77, 109, 0.35);
+  color: inherit;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #1a0b16; /* Dark romantic Artistic Flair base color */
+  overflow-x: hidden;
+  font-family: var(--font-sans);
+}
+
+/* Artistic Flair Specialized UI Classes */
+.artistic-gradient-bg {
+  background: radial-gradient(circle at 50% 50%, #4a0e2e 0%, #2d0b2e 40%, #1a0b16 100%);
+}
+
+.artistic-glass-panel {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 40px 100px rgba(0, 0, 0, 0.5);
+}
+
+.artistic-text-gradient {
+  background: linear-gradient(to bottom, #ffffff 0%, #ff99ac 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.artistic-btn-primary {
+  background: #ff4d6d;
+  box-shadow: 0 10px 30px rgba(255, 77, 109, 0.4);
+  transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.artistic-btn-primary:hover {
+  transform: scale(1.05);
+  box-shadow: 0 15px 35px rgba(255, 77, 109, 0.6);
+}
+

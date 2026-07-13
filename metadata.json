@@ -1,0 +1,6 @@
+{
+  "name": "Birthday Surprise for Shrijuuu",
+  "description": "An interactive digital romantic storybook crafted with floating hearts, music synthesizer, photo scrapbooks, letters, and custom surprises to celebrate Shrijuuu's birthday.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
